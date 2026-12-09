@@ -1,3 +1,5 @@
+DEPRECATED - This repository has been archived and is no longer maintained. The code is provided for historical reference and may contain unpatched or unknown vulnerabilities. It should not be used in production systems.
+
 # Microelectrode Array Network Formation Assay Pre-Processing Scripts
 
 These scripts can be used to process the experimental data from microelectrode array recordings.
